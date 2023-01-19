@@ -1,0 +1,1 @@
+For documentation please refer to the (ReadTheDocs)[https://jps-api-wrapper.readthedocs.io/en/latest/] page.
